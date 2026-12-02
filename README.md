@@ -1,57 +1,36 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Christopher Lam</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Christopher Lam</h1> <p align="center"> <b>AI Engineer</b> · I build AI agents, evals, and the infrastructure that takes them from idea to production </p> <p align="center"> <a href="https://portfolio-christopher-1.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/christopher-r-lam-2b3647250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://x.com/chris_lam4113"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a> <a href="mailto:ch.lam1328@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p>
+📌 About Me
+🤖 AI engineer who loves building: taking an idea all the way to a product with real users and infra that scales
+🧠 Focused on agents, evals, RAG, and fine-tuning small models
+💼 Previously built AI sales agents at AgentPress (multichannel outreach, AI-driven CRM pipeline, human-in-the-loop controls) and an AI calendar agent used by 5,000+ people at DevFortress
+🏆 Won Best ElevenLabs Project at MongoDB's AI Hackathon (1 of 4 winners out of 90 teams)
+🎓 B.S. Software Engineering, Western University (2026)
+📍 Toronto / SF Bay Area
+🚀 Featured Projects
+Project	What it does	Stack
+⚖️ Judgeman	Open-source step-level eval tool (on PyPI) that flags wasted, dangerous, and untested steps in Claude Code, Agents SDK, and OpenTelemetry traces. A LoRA fine-tuned Qwen 3.5 9B judge matches Opus 5.5 judgment at ~⅓ the cost, validated on 516 hand-labeled steps.	Python, Unsloth, LoRA, Hugging Face, OpenTelemetry, OpenRouter
+🎙️ Keepsake	AI voice companion for dementia care with persistent memory and family-verified recall. 🏆 Best ElevenLabs Project, MongoDB AI Hackathon.	Next.js, MongoDB Vector Search, ElevenLabs, Voyage AI, Gemini, LangChain
+🗺️ CodeAtlas	Ingests a GitHub repo and runs a LangGraph pipeline that generates architecture diagrams, onboarding docs, and dependency insights. Used by 50 developers.	Next.js, FastAPI, LangGraph, Pinecone, AWS Bedrock, SQS, ECS
+🛠️ Tech Stack
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+AI / ML
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+<p> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Unsloth-6B46C1?style=flat-square" alt="Unsloth" /> <img src="https://img.shields.io/badge/LoRA-0F172A?style=flat-square" alt="LoRA" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square" alt="OpenRouter" /> <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square" alt="ElevenLabs" /> <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" /> </p>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=christopher4113"><img src="https://www.gitskins.com/api/section/stats?username=christopher4113&theme=github-dark&mode=dark" alt="christopher4113's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=christopher4113&theme=nightowl&hide_border=true&cache_seconds=86400" alt="christopher4113's GitHub Streak" width="49%" />
-</p>
+Languages
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=christopher4113&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=christopher4113&theme=github-dark&mode=dark" alt="Christopher Lam's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=christopher4113&theme=github-dark&mode=dark" alt="christopher4113's Activity Graph" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=python,ts,js,go&perline=10" alt="Languages" /></p>
 
-## 🛠️ Languages & Tools
+Frameworks
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+<p><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react,bun&perline=10" alt="Frameworks" /></p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+Data & Vector Stores
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<p> <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&perline=10" alt="Databases" /> &nbsp; <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone" /> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB" /> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> </p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+Infra
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=christopher4113&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=christopher4113&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=christopher4113&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Christopher Lam · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=christopher4113">GitSkins</a></sub></p>
+<p><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,vercel,linux&perline=10" alt="Infra" /></p>
+📊 GitHub Stats
+<p align="center"> <img src="https://www.gitskins.com/api/section/stats?username=christopher4113&theme=github-dark&mode=dark" alt="christopher4113's GitHub Stats" width="49%" /> <img src="https://streak-stats.demolab.com/?user=christopher4113&theme=nightowl&hide_border=true&cache_seconds=86400" alt="christopher4113's GitHub Streak" width="49%" /> </p> <p align="center"> <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=christopher4113&theme=github-dark&mode=dark" alt="christopher4113's Activity Graph" /> </p> <p align="center"><sub>Stats by <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=christopher4113">GitSkins</a></sub></p>
